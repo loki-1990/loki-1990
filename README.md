@@ -41,7 +41,8 @@ Stay tuned — repos will be available soon!
 ---
 
 ## 📊 GitHub Stats
-![Lokesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=loki-1990&show_icons=true&theme=default)
+![Lokesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=loki-1990&show_icons=true&theme=default&count_private=true&include_all_commits=true&hide=contribs&cache_seconds=7200)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=loki-1990)](https://git.io/streak-stats)
 
 ---
 
